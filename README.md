@@ -152,8 +152,8 @@ O protocolo DVRIP/Sofia foi implementado do zero neste projeto. O entendimento d
 protocolo (formato dos pacotes, IDs de mensagem e o hash de senha "sofia") teve como
 referência o projeto **[python-dvr](https://github.com/NeiroNx/python-dvr)**, ao qual
 fica o agradecimento. O `sofia_hash` segue o algoritmo canônico de interoperabilidade do
-Xiongmai. Não foi possível confirmar a licença do python-dvr; se você for reusar código,
-verifique a licença dele na fonte.
+Xiongmai. A versão mantida pela **[OpenIPC](https://github.com/OpenIPC/python-dvr)** está
+sob licença **MIT**.
 
 ## Aviso
 

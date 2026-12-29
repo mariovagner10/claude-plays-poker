@@ -155,8 +155,8 @@ The DVRIP/Sofia protocol was implemented from scratch in this project. Understan
 protocol (packet format, message IDs and the "sofia" password hash) was informed by the
 **[python-dvr](https://github.com/NeiroNx/python-dvr)** project, which is gratefully
 acknowledged. `sofia_hash` follows Xiongmai's canonical interoperability algorithm. The
-python-dvr license could not be confirmed; if you plan to reuse its code, check its license
-at the source.
+version maintained by **[OpenIPC](https://github.com/OpenIPC/python-dvr)** is licensed
+under **MIT**.
 
 ## Disclaimer
 
