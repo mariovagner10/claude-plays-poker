@@ -1,0 +1,20 @@
+# Segredos e dados locais — nunca versionar
+.env
+.venv/
+__pycache__/
+*.pyc
+*.bin
+*.jpg
+
+# Pastas de trabalho da camera (fotos da casa, fila da ponte)
+fotos/
+ponte/
+vendor/
+
+# Sobra nao usada (cliente embutido em camera.py)
+xmdvr.py
+
+# Excecao: imagens de documentacao podem entrar
+!docs/*.jpg
+!docs/*.png
+!docs/*.gif

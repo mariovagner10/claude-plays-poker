@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+if exist ".venv\Scripts\python.exe" (".venv\Scripts\python.exe" ponte.py) else (python ponte.py)
+pause
