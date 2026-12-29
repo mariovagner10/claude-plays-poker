@@ -6,13 +6,9 @@
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📹 ESPAÇO PARA O GIF / VÍDEO DA PARTIDA (ainda vou gravar)   ║
-  ║  Coloque o arquivo em docs/ e troque a linha abaixo.          ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
-<p align="center"><em>🎬 Demo em vídeo em breve.</em></p>
+<p align="center"><img src="docs/demo.gif" width="300" alt="Claude lê as cartas pela câmera e aposta numa mesa de pôquer"></p>
+
+<p align="center"><em>Animação feita com IA. A partida foi de verdade.</em></p>
 
 ---
 

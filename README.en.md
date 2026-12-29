@@ -6,13 +6,9 @@
 
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📹 SPACE FOR THE MATCH GIF / VIDEO (to be recorded)         ║
-  ║  Drop the file in docs/ and replace the line below.           ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
-<p align="center"><em>🎬 Video demo coming soon.</em></p>
+<p align="center"><img src="docs/demo.gif" width="300" alt="Claude reads the cards through the camera and bets at a poker table"></p>
+
+<p align="center"><em>AI-generated animation. The match was real.</em></p>
 
 ---
 

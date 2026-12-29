@@ -5,6 +5,7 @@ __pycache__/
 *.pyc
 *.bin
 *.jpg
+*.mp4
 
 # Pastas de trabalho da camera (fotos da casa, fila da ponte)
 fotos/
