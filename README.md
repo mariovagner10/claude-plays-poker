@@ -123,9 +123,45 @@ Limites de segurança na ponte: `mover` ≤ 3s, `esperar` ≤ 150s, `falar` ≤ 
 
 ## Câmeras compatíveis
 
-Testado em **uma** câmera **Xiongmai/iCSee** (família do app iCSee, protocolo DVRIP/Sofia
-na porta 34567). **Outras câmeras podem não funcionar** — mesmo dentro da mesma marca há
-variações de firmware. Se a sua não responder, provavelmente ela não fala esse protocolo.
+O que vale **não é a marca na caixa**, e sim o protocolo **DVRIP/Sofia** na porta
+**34567** — e isso muda com o firmware.
+
+### ✅ Testada
+- **Aitek** (Xiongmai, app **iCSee**), firmware **IPC_GK7201V300_G2-WR-V_S38**.
+  Foto, movimento, presets e fala.
+
+### 🟡 Podem funcionar (não testadas)
+- Câmeras Wi-Fi **com motor** que usam o app **iCSee** ou **XMEye** e têm a **porta 34567**
+  aberta na rede local.
+- **Gravadores DVR/NVR de base Xiongmai.** Há relatos dessa porta em aparelhos **SANNCE**,
+  **H.View** e em alguns **Annke** e **Q-See** antigos
+  ([referência](https://internet-security.com/ports/port-34567-TCP.html)). Atenção: são
+  **gravadores**, não a câmera em si, e podem **não ter PTZ nem fala**.
+
+> A marca na caixa **não garante nada**. O que vale é o protocolo DVRIP/Sofia, e ele muda
+> conforme o firmware.
+
+### ❌ Não funcionam hoje
+- Câmeras que só oferecem **RTSP/ONVIF** ou que só funcionam pela **nuvem do fabricante**.
+  O projeto ainda não fala esses protocolos.
+
+### 🔎 Como descobrir se a tua serve
+1. Veja se o app dela é o **iCSee** ou o **XMEye**.
+2. Descubra o **IP** dela no app ou no roteador.
+3. No PowerShell: `Test-NetConnection IP_DA_CAMERA -Port 34567`
+4. Se der `TcpTestSucceeded: True`, preencha o `.env` e rode: `python camera.py foto`
+
+Teste **só câmera própria** e **não insista** se a senha for recusada (a conta pode travar).
+
+### 📷 Preciso de motor?
+O prompt do [JOGADOR.md](JOGADOR.md) usa **3 posições salvas**, então o ideal é uma câmera
+**com motor (PTZ)**. Uma câmera fixa que enxergue tudo exigiria adaptar o prompt — e isso
+**não foi testado**.
+
+### 🙋 Testou a tua?
+Abra uma [issue de câmera testada](https://github.com/mariovagner10/claude-plays-poker/issues/new?template=camera-testada.md)
+contando **marca, modelo, firmware** e o que funcionou. **Não poste senha, IP nem foto de
+casa.**
 
 ### 💡 Dica técnica de PTZ (pode poupar horas)
 No firmware testado, um comando de **movimento** só funciona com **`"Preset": 65535`**
@@ -165,6 +201,7 @@ nem com o fabricante da câmera. Marcas e nomes citados pertencem aos seus donos
 ## Próximos passos
 
 - Mais jogadores na mesa (não só heads-up).
+- Suporte a câmeras RTSP/ONVIF.
 - Vídeo da revanche no YouTube.
 
 **Placar atual: Iceman 1 × 0 Claude.** A revanche vem. 😏
